@@ -10,6 +10,9 @@ Dépôt de travail Instagram de Célian, coach sportif à domicile à Lyon.
   (le copier dans `~/.claude/instagram/voice.md` en début de session, avec `log.md`).
 - Scripts validés : `.claude/instagram/reels/`. Historique : `.claude/instagram/log.md`.
 - Suivi tournage / publication : `.claude/instagram/suivi.md`.
+- Notes d'appels clients : modèle `.claude/appels/modele-fiche.md`. Quand Célian colle une
+  transcription ou envoie un audio d'appel (enregistré sur son iPhone), remplir une fiche avec
+  ce modèle et l'afficher dans le chat. Ne jamais committer les fichiers audio.
 
 ## Façon de travailler avec Célian
 

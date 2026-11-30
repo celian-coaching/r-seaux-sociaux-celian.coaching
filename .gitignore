@@ -5,3 +5,9 @@
 .claude/skills/short-editing/assets/icons/*.png
 .claude/skills/short-editing/assets/icons/glyph/
 video-agent/
+
+# Enregistrements d'appels clients : jamais dans le dépôt
+*.m4a
+*.mp3
+*.wav
+.claude/appels/audio/
