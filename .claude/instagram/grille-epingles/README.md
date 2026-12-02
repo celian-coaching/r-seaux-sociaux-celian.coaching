@@ -22,3 +22,12 @@ Publier les images telles quelles, sans recadrer dans Instagram.
 
 Regénérer : `node .claude/instagram/grille-epingles/source/render.js .claude/instagram/grille-epingles grille-epure.html`
 (version avec texte : `source/grille.html`, sans le dernier argument).
+
+## Version couvertures de reels (9:16)
+
+Dossier `reels-9x16/` : `couverture-1.png` (gauche), `couverture-2.png` (milieu), `couverture-3.png` (droite),
+en 1080 x 1920. Même design épuré. La grille du profil montre le centre 3:4 de chaque couverture
+(1080 x 1440), et le logo se raccorde sur cette zone. Dans Insta, garder le cadrage de la grille centré.
+Aperçus : `apercu-grille.png` (rendu sur le profil) et `apercu-9x16.png` (couvertures entières).
+
+Regénérer : `node .claude/instagram/grille-epingles/source/render-reels.js`.
