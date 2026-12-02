@@ -8,6 +8,7 @@ Dépôt de travail Instagram de Célian, coach sportif à domicile à Lyon.
 - Suivi tournage / publication : `.claude/instagram/suivi.md`.
 - Charte graphique CD Coaching (couleurs, polices, logos, motifs, pictos) : `.claude/instagram/charte/`.
 - LinkedIn (bannières et sources) : `linkedin/`.
+- Grille des 3 posts épinglés Insta (bannière en 3 morceaux) : `.claude/instagram/grille-epingles/`.
 
 ## Façon de travailler avec Célian
 
